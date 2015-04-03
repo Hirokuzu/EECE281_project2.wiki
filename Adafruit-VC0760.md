@@ -6,7 +6,7 @@ Requires the following header files:
 
 Adafruit_VC0706.h, SPI.h, SoftwareSerial.h
 
-defines chipSelect 10 //used to select the camera chip which is in pin 10 in the example in the library but will probably be different, must be set as output in setup. Then follows the following steps:
+defines chipSelect 10 `used to select the camera chip which is in pin 10 in the example in the library but will probably be different, must be set as output in setup` Then follows the following steps:
 
 SoftwareSerial cameraconnection = SoftwareSerial(2, 3); `creates a serial connection between the camera and arduino`
 
