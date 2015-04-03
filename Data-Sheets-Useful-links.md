@@ -1,6 +1,6 @@
 ### Arduino Communication
 
-[Wire library](http://arduino.cc/en/reference/wire)
+[Wire library](http://arduino.cc/en/reference/wire)  
 
 ### Camera Shield
 [Wiki](http://www.seeedstudio.com/wiki/Camera_Shield) - best information we could find so far
