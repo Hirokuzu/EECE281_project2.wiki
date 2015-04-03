@@ -9,6 +9,12 @@ SPI is used to synchronize data transfer between microcontrollers. Each microcon
 
 As listed above, the Slave select pin is only used in slave mode. To avoid the Arduino from switching into slave mode, make sure that `pin 10` is set to `OUTPUT`.
 
+## Transferring Over SPI
+
+Make sure you [`SPI.begin()`](http://arduino.cc/en/Reference/SPIBegin) to start using the SPI pins in SPI mode! The pin values will be initialized for you. If you need to switch back, use [`SPI.end()`](http://arduino.cc/en/Reference/SPIEnd).
+
+It's just the `SPI.transfer(val)`(http://arduino.cc/en/Reference/SPITransfer) function! This sends a one-byte `val` out and returns one byte read from SPI.
+
 ## Things to be aware of:
 
 Because SPI is a fairly loose standard, different devices might implement different methods of data transfer. The below SPI functions are here to help you out:
