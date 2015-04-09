@@ -1,10 +1,12 @@
-A tentative layout for the modules connecting to our Arduinos. If there needs to be any changes, please let all team members know.
+April 8, 2015 - ALL PINS REASSIGNED DUE TO MEMORY REQUIREMENTS OF ALL OUR LIBRARIES.
+
+Communication between Arduinos is now required. All pins (besides pin 0 and 1) have been accounted for.
 
 ## Component requirements
 
 | Component | Interrupt?(2 or 3) | SPI? (3 + #y pins) | PWM | Analog | Digital |
 |-----------|--------------------|--------------------|-----|--------|---------|
-| WiFi (CC3000) |              Y |                  y |   0 |      0 |       3 |
+| WiFi (CC3000) |              Y |                  y |   0 |      0 |       4 |
 | Camera module (VC0706 + OV7725) | N |             y |   0 |      0 |       0 |
 | Keypad (COM-08653) |         N |                  n |   0 |      0 |       7 |
 | LCD       |                  N |                  n |   0 |      0 |       6 |
@@ -16,27 +18,34 @@ Note that the RGBLED doesn't actually need PWM; it can use Digital pins just as 
 
 ## Pin assignments for Arduinos
 
-Console:
+Master:
 
 | Pin | Use |
 |-----|-----|
 | D0-1 | Serial |
-| D2 | WiFi External Interrupt |
-| D3 | WiFi VBAT_EN |
-| D4-5 | Motor control/PWM |
-| D6-7 | Ultrasonic Sensor |
-| D8-10 | Slave select (SD for WiFi, WiFi, Camera) |
+| D2 | Door |
+| D3 | IRQ |
+| D4 | SD |
+| D5 | VBAT_EN |
+| D6-8 | Keypad Columns |
+| D9 | Arduino 2 |
+| D10 | CC3000 |
 | D11-13 | SPI Interface |
-| A0-3 | unused |
-| A4-5 | Wire Interface |
+| A0-1 | Ultrasonic |
+| A2-5 | Keypad rows |
 
-Sensor:
+Slave:
 
 | Pin | Use |
 |-----|-----|
 | D0-1 | Serial |
-| D2-8 | Keypad |
-| D9-11 | RGBLED |
-| D12-D13 | LCD(2/6) |
-| A0-A3 | LCD(4/6) |
-| A4-A5 | Wire Interface |
+| D2 | RX |
+| D3 | R_LED |
+| D4-5 | Motor |
+| D6 | G_LED |
+| D7 | TX |
+| D8 | Piezo |
+| D9 | B_LED |
+| D10 | Slave Select |
+| D11-D13 | SPI |
+| A0-A5 | LCD |
