@@ -1,6 +1,10 @@
 ### Arduino Communication
 
-- [Wire library](http://arduino.cc/en/reference/wire)  
+- [Wire library](http://arduino.cc/en/reference/wire)
+
+### SPI
+
+- [Arduino Master/Slave](http://www.gammon.com.au/forum/?id=10892&reply=1#reply1)
 
 ### Camera Shield
 - [Wiki](http://www.seeedstudio.com/wiki/Camera_Shield) - best information we could find so far
